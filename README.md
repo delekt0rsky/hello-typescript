@@ -15,3 +15,6 @@ this project here is a learning exercise for ts & got basics
 - tech installed
 - repo created
 - commit made
+- tried adding a branch
+
+ASDSADASD
